@@ -77,12 +77,12 @@ main() {
     echo "Creating EC2 instance..."
 
     # Specify the parameters for creating the EC2 instance
-    AMI_ID="ami-01d0334e94e895e89"
+    AMI_ID="ami-"
     INSTANCE_TYPE="t3.micro"
-    KEY_NAME="shell-practice-key"
-    SUBNET_ID="subnet-0ebec43d4bb7e1fa8"
-    SECURITY_GROUP_IDS="sg-0a621b573309d3874"  # Add your security group IDs separated by space
-    INSTANCE_NAME="Shell-Script-EC2-Demo"
+    KEY_NAME="" #Name of SSH Key 
+    SUBNET_ID="subnet-"
+    SECURITY_GROUP_IDS="sg-"  # Add your security group IDs separated by space
+    INSTANCE_NAME="Shell-Script-EC2-Demo"  # Name of Instance
 
     # Call the function to create the EC2 instance
     create_ec2_instance "$AMI_ID" "$INSTANCE_TYPE" "$KEY_NAME" "$SUBNET_ID" "$SECURITY_GROUP_IDS" "$INSTANCE_NAME"
